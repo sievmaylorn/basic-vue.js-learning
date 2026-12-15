@@ -69,3 +69,4 @@ ex : const user = reactive({
 
 7. Event Handling គឺជាមេរៀនសំខាន់មួយសម្រាប់ Frontend Developer ព្រោះវាធ្វើឱ្យ Website អាចឆ្លើយតបទៅនឹងសកម្មភាពរបស់ User។
 ==> - Event Handling គឺជាមេរៀនសំខាន់មួយសម្រាប់ Frontend Developer ព្រោះវាធ្វើឱ្យ Website អាចឆ្លើយតបទៅនឹងសកម្មភាពរបស់ User។
+- v-on ឬ Shortcut @ ដើម្បី Handle Events 
