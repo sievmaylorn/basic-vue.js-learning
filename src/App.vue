@@ -14,6 +14,7 @@ import ClassBinding from './components/learning/ClassAndStyleBinding/ClassBindin
 import StyleBinding from './components/learning/ClassAndStyleBinding/StyleBinding.vue';
 
 import VIF from './components/learning/ConditionalRendering/VIF.vue';
+import ListRendering from './components/learning/ListRendering/ListRendering.vue';
 import VelseIf from './components/learning/ConditionalRendering/VelseIf.vue';
 </script>
 
@@ -59,6 +60,9 @@ import VelseIf from './components/learning/ConditionalRendering/VelseIf.vue';
     <hr>
     <p>v-if, v-else-if, v-else</p>
     <VelseIf/>
+
+    <hr><h2>List Rendering</h2>
+    <ListRendering/>
 
 
 </template>

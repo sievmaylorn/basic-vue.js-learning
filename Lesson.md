@@ -1,4 +1,4 @@
-+ Essentials
++ Essentials in Vue.js
 1. Template Syntax
 1.1 Definition (និយមន័យ)
 Template Syntax គឺជា Syntax របស់ Vue.js ដែលអនុញ្ញាតឱ្យយើងបង្ហាញ Data ពី JavaScript ទៅកាន់ HTML នៅក្នុង Browser។
@@ -9,12 +9,12 @@ Template Syntax គឺជា Syntax របស់ Vue.js ដែលអនុញ្
 
 1.2 Important Syntax
 Syntax	Purpose
-{{ }}	: បង្ហាញ Data (Interpolation)
-v-bind ឬ :	Bind HTML attributes
-v-if	: បង្ហាញ Element តាមលក្ខខណ្ឌ
-v-for :	Loop Data
-v-on ឬ @	: Handle Events
-v-model	: Two-way Data Binding
+- {{ }}	: បង្ហាញ Data (Interpolation)
+- v-bind ឬ :	Bind HTML attributes
+- v-if	: បង្ហាញ Element តាមលក្ខខណ្ឌ
+- v-for :	Loop Data
+- v-on ឬ @	: Handle Events
+- v-model	: Two-way Data Binding
 
 2. Reactivity Fundamentals
 2.1 Definition (និយមន័យ)
@@ -61,3 +61,11 @@ ex : const user = reactive({
 បើ false Element មិនត្រូវបាន Render	          បើ false ប្រើ display: none
 សាកសមសម្រាប់លក្ខខណ្ឌដែលមិនសូវប្ដូរញឹកញាប់	      សាកសមសម្រាប់ការបង្ហាញ/លាក់ញឹកញាប់
 
++v-for : គឺជា Vue Directive ដែលប្រើសម្រាប់បង្ហាញទិន្នន័យច្រើនៗ (List of Data) នៅក្នុង HTML ដោយមិនចាំបាច់សរសេរ HTML ម្តងៗ។
+
+6. List Rendering : គឺជាការបង្ហាញទិន្នន័យច្រើនៗ (List of Data) នៅលើ Browser ដោយមិនចាំបាច់សរសេរ HTML ម្តងមួយៗ។
+(ប្រើវាញឹកញាប់ក្នុងការបង្ហាញ Data ពី API ទៅកាន់ UI)
+ <div v-for="e in emp" :key="e.id"> ..<div/> : <!-- key គឺជា Unique Identifier ដែលជួយឱ្យ Vue សម្គាល់ថា Item មួយណាជា Item មួយណា នៅពេល Data ផ្លាស់ប្ដូរ។ -->
+
+7. Event Handling គឺជាមេរៀនសំខាន់មួយសម្រាប់ Frontend Developer ព្រោះវាធ្វើឱ្យ Website អាចឆ្លើយតបទៅនឹងសកម្មភាពរបស់ User។
+==> - Event Handling គឺជាមេរៀនសំខាន់មួយសម្រាប់ Frontend Developer ព្រោះវាធ្វើឱ្យ Website អាចឆ្លើយតបទៅនឹងសកម្មភាពរបស់ User។
