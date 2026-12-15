@@ -10,6 +10,11 @@ import ReactivityFun1  from './components/learning/ReactivityFundamental/Reactiv
 import ReactivityFun2 from './components/learning/ReactivityFundamental/ReactivityFun2.vue';
 
 import Computed1 from './components/learning/Computed/Computed1.vue';
+import ClassBinding from './components/learning/ClassAndStyleBinding/ClassBinding.vue';
+import StyleBinding from './components/learning/ClassAndStyleBinding/StyleBinding.vue';
+
+import VIF from './components/learning/ConditionalRendering/VIF.vue';
+import VelseIf from './components/learning/ConditionalRendering/VelseIf.vue';
 </script>
 
 <template>
@@ -37,6 +42,23 @@ import Computed1 from './components/learning/Computed/Computed1.vue';
    <hr>
     <p>Computed properties</p>
     <Computed1/>
+
+    <hr>
+    <h2>Class Binding</h2>
+    <ClassBinding/>
+
+    <hr>
+    <h2>Style Binding</h2>
+    <StyleBinding/>
+
+    <hr>
+    <h2>Conditional Rendering</h2>
+    <p>v-if, v-else</p>
+    <VIF/>
+
+    <hr>
+    <p>v-if, v-else-if, v-else</p>
+    <VelseIf/>
 
 
 </template>

@@ -35,3 +35,29 @@ ex : const user = reactive({
 ==> Reactivity គឺជា Core System របស់ Vue ដែលធ្វើឱ្យ UI Update នៅពេល Data ផ្លាស់ប្ដូរ។
 
 3. Computed Properties : computed() បង្កើត តម្លៃដែលគណនាពីតម្លៃផ្សេងទៀត ដោយស្វ័យប្រវត្តិ។ Vue cache លទ្ធផលនេះ ហើយគណនាឡើងវិញតែនៅពេល dependency របស់វាផ្លាស់ប្តូរប៉ុណ្ណោះ។
+
+<!--  -->
+4. Class and Style Binding :
+<!--  -->
+
+5. Conditional Rendering គឺជាការបង្ហាញ ឬលាក់ HTML Elements នៅលើ Browser ដោយផ្អែកលើលក្ខខណ្ឌ (Condition)។
+
+==> In Vue.js Directive សំខាន់ៗចំនួន 3៖
+- v-if ប្រើសម្រាប់បង្ហាញ Element នៅពេល Condition ជា true។
+- v-else-if : ពិនិត្យ Condition បន្ទាប់ (ប្រើនៅពេលយើងមានលក្ខខណ្ឌច្រើន)
+- v-else : បង្ហាញនៅពេល Condition ខាងលើទាំងអស់ជា false
+
+  (=) Equality meaning in JS and TS :
+  - = គឺប្រើសម្រាប់ដាក់តម្លៃ (Assignment)។
+  - == ប្រៀបធៀបតម្លៃ ដោយអាចបម្លែង Type។
+    ex. : 5 == "5"	true	Converts string to number
+  - === (Strict Equality) ប្រៀបធៀបទាំងតម្លៃ និង Type ដោយមិនបម្លែង Type។
+    ex. : 1 === 1	true	Same value and type
+
++ v-show : ប្រើសម្រាប់បង្ហាញ ឬលាក់ Element ដូច v-if ប៉ុន្តែរបៀបធ្វើការខុសគ្នា។
++ v-if VS v-show : 
+- v-if	                                      - v-show
+បង្កើត ឬលុប Element តាម Condition	          Element នៅតែមានក្នុង DOM
+បើ false Element មិនត្រូវបាន Render	          បើ false ប្រើ display: none
+សាកសមសម្រាប់លក្ខខណ្ឌដែលមិនសូវប្ដូរញឹកញាប់	      សាកសមសម្រាប់ការបង្ហាញ/លាក់ញឹកញាប់
+
