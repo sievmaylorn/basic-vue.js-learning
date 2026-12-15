@@ -17,7 +17,9 @@ import VIF from './components/learning/ConditionalRendering/VIF.vue';
 import ListRendering from './components/learning/ListRendering/ListRendering.vue';
 import VelseIf from './components/learning/ConditionalRendering/VelseIf.vue';
 
-import EventHandling from './components/learning/EventHandling/EventHandling.vue';
+import EventHandling from './components/learning/EventHandling/EventHandling1.vue';
+import EventHandling2 from './components/learning/EventHandling/EventHandling2.vue';
+import EventHandlingWithParameter from './components/learning/EventHandling/EventHandlingWithParameter.vue';
 </script>
 
 <template>
@@ -69,6 +71,14 @@ import EventHandling from './components/learning/EventHandling/EventHandling.vue
     <hr>
     <h2>Event Handling</h2>
     <EventHandling/>
+<br>
+    <p>EventHandling2</p>
+    <EventHandling2/>
+
+    <br>
+    <p>EventHandlingWithParameter</p>
+    <EventHandlingWithParameter/>
+
     
 
 
