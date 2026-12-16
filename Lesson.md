@@ -66,7 +66,18 @@ ex : const user = reactive({
 6. List Rendering : គឺជាការបង្ហាញទិន្នន័យច្រើនៗ (List of Data) នៅលើ Browser ដោយមិនចាំបាច់សរសេរ HTML ម្តងមួយៗ។
 (ប្រើវាញឹកញាប់ក្នុងការបង្ហាញ Data ពី API ទៅកាន់ UI)
  <div v-for="e in emp" :key="e.id"> ..<div/> : <!-- key គឺជា Unique Identifier ដែលជួយឱ្យ Vue សម្គាល់ថា Item មួយណាជា Item មួយណា នៅពេល Data ផ្លាស់ប្ដូរ។ -->
+ - v-for : 
 
 7. Event Handling គឺជាមេរៀនសំខាន់មួយសម្រាប់ Frontend Developer ព្រោះវាធ្វើឱ្យ Website អាចឆ្លើយតបទៅនឹងសកម្មភាពរបស់ User។
 ==> - Event Handling គឺជាមេរៀនសំខាន់មួយសម្រាប់ Frontend Developer ព្រោះវាធ្វើឱ្យ Website អាចឆ្លើយតបទៅនឹងសកម្មភាពរបស់ User។
 - v-on ឬ Shortcut @ ដើម្បី Handle Events 
+
++ Method Handlers គឺជាវិធីសាស្ត្រមួយក្នុង Vue.js ដែលអនុញ្ញាតឱ្យយើងហៅ Function ដែលបានប្រកាសនៅក្នុង <script setup> នៅពេល User ធ្វើសកម្មភាពណាមួយលើ UI។
+
++ Event Modifiers គឺជា Feature របស់ Vue ដែលជួយគ្រប់គ្រង Event ដោយមិនចាំបាច់សរសេរ JavaScript Code ច្រើន។
+- Modifier	     - Purpose
+ .prevent	         បញ្ឈប់ Default Browser Action
+ .stop	           បញ្ឈប់ Event Propagation
+ .once	           ដំណើរការតែម្តង
+ .self	           ដំណើរការតែពេល Click លើ Element ផ្ទាល់
+ .enter	           ដំណើរការពេលចុច Enter

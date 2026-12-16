@@ -20,6 +20,10 @@ import VelseIf from './components/learning/ConditionalRendering/VelseIf.vue';
 import EventHandling from './components/learning/EventHandling/EventHandling1.vue';
 import EventHandling2 from './components/learning/EventHandling/EventHandling2.vue';
 import EventHandlingWithParameter from './components/learning/EventHandling/EventHandlingWithParameter.vue';
+
+import EventObject from './components/learning/EventHandling/EventObject.vue';
+
+import MethodHandler from './components/learning/EventHandling/MethodHandler.vue';
 </script>
 
 <template>
@@ -78,6 +82,18 @@ import EventHandlingWithParameter from './components/learning/EventHandling/Even
     <br>
     <p>EventHandlingWithParameter</p>
     <EventHandlingWithParameter/>
+
+    <hr>
+    <br>
+    <h2>EventObject</h2>
+    <EventObject/>
+
+    <br>
+    <hr>
+    <h2>
+      MethodHandler
+    </h2>
+    <MethodHandler/>
 
     
 
