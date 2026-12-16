@@ -14,7 +14,9 @@ Syntax	Purpose
 - v-if	: បង្ហាញ Element តាមលក្ខខណ្ឌ
 - v-for :	Loop Data
 - v-on ឬ @	: Handle Events
-- v-model	: Two-way Data Binding
+- v-model	: v-model ធ្វើ Two-Way Data Binding (ភ្ជាប់ទិន្នន័យទាំង ២ ទិស)៖
+  .UI → Script: ពេល User វាយ ឬជ្រើសរើសក្នុង Form → តម្លៃ ref ផ្លាស់ប្ដូរដោយស្វ័យប្រវត្តិ។
+  .Script → UI: ពេលកែតម្លៃ ref ក្នុង <script> → តម្លៃក្នុង Form ក៏ Update តាមដែរ។
 
 2. Reactivity Fundamentals
 2.1 Definition (និយមន័យ)
@@ -74,10 +76,34 @@ ex : const user = reactive({
 
 + Method Handlers គឺជាវិធីសាស្ត្រមួយក្នុង Vue.js ដែលអនុញ្ញាតឱ្យយើងហៅ Function ដែលបានប្រកាសនៅក្នុង <script setup> នៅពេល User ធ្វើសកម្មភាពណាមួយលើ UI។
 
-+ Event Modifiers គឺជា Feature របស់ Vue ដែលជួយគ្រប់គ្រង Event ដោយមិនចាំបាច់សរសេរ JavaScript Code ច្រើន។
-- Modifier	     - Purpose
++ Event Modifiers គឺជាពាក្យបន្ថែមដែលដាក់ក្រោយ Event ដោយប្រើសញ្ញាចុច (.) ដូចជា @submit.prevent ឬ @click.stop។
+
+វាជួយគ្រប់គ្រងឥរិយាបថរបស់ DOM Event នៅក្នុង <template> ដោយផ្ទាល់ ដើម្បីឱ្យ <script> របស់យើងស្អាត ហើយមិនចាំបាច់សរសេរ event.preventDefault() ឬ event.stopPropagation() ច្រើនដងទេ។
+
+--> Event Modifiers គឺជា Feature របស់ Vue ដែលជួយគ្រប់គ្រង Event ដោយមិនចាំបាច់សរសេរ JavaScript Code ច្រើន។
+- Modifier	     - Purpose (គោលបំណង)
  .prevent	         បញ្ឈប់ Default Browser Action
- .stop	           បញ្ឈប់ Event Propagation
+ .stop	           បញ្ឈប់ Event Propagation (for បញ្ឈប់ Event កុំឱ្យឆ្លងឡើងទៅ Parent Element (Event Bubbling))
  .once	           ដំណើរការតែម្តង
  .self	           ដំណើរការតែពេល Click លើ Element ផ្ទាល់
  .enter	           ដំណើរការពេលចុច Enter
+ .capture	         Event Modifier ដែលធ្វើឱ្យ Parent ចាប់យក Event មុនពេល Event ទៅដល់ Child។
+ .passive	         Event Handler នេះមិនមានបំណងបញ្ឈប់ Default Browser Behavior ទេ។ ដូច្នេះ Browser អាចបន្តសកម្មភាពរបស់វាបានដោយមិនចាំបាច់រង់ចាំ។
+
+ 8. Form Input Bindings 
+ => Form Input Binding គឺជាវិធីដែល Vue.js ប្រើដើម្បីភ្ជាប់ទិន្នន័យ (Data) រវាង Input របស់អ្នកប្រើប្រាស់ និង JavaScript Variable ដោយប្រើ v-model។
+ - v-model	: v-model ធ្វើ Two-Way Data Binding (ភ្ជាប់ទិន្នន័យទាំង ២ ទិស)៖
+  .UI → Script: ពេល User វាយ ឬជ្រើសរើសក្នុង Form → តម្លៃ ref ផ្លាស់ប្ដូរដោយស្វ័យប្រវត្តិ។
+  .Script → UI: ពេលកែតម្លៃ ref ក្នុង <script> → តម្លៃក្នុង Form ក៏ Update តាមដែរ។
+
+=> v-model Modifiers សំខាន់ៗទាំង ៣ : 
+  Modifier :      តួនាទី                              ឧទាហរណ៍                   
+  .lazy           Update តម្លៃពេល change              <input v-model.lazy="msg" />
+                  (ចេញពីប្រអប់ ឬចុច Enter) 
+                  មិនមែនរាល់ពេលវាយអក្សរនីមួយៗទេ
+                  
+  .number          បម្លែងតម្លៃពី string ទៅជា number    <input type="number" v-model.number="age" />
+                  ដោយស្វ័យប្រវត្តិ
+          
+  .trim            លុបដកឃ្លា (space) ខាងមុខ          <input v-model.trim="username" />
+                  និងខាងក្រោយដោយស្វ័យប្រវត្តិ

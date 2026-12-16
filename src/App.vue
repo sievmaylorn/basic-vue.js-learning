@@ -1,29 +1,33 @@
 <script setup lang="ts">
 import HelloWorld from './components/HelloWorld.vue'
 import TheWelcome from './components/TheWelcome.vue'
-import TemplateSyntax1 from './components/learning/Templateyntax/TemplateSyntax1.vue';
+import TemplateSyntax1 from './components/Essentials/Templateyntax/TemplateSyntax1.vue';
 
 // 
 
-import TemplateSyntax2 from './components/learning/Templateyntax/TemplateSyntax2.vue';
-import ReactivityFun1  from './components/learning/ReactivityFundamental/ReactivityFun1.vue'
-import ReactivityFun2 from './components/learning/ReactivityFundamental/ReactivityFun2.vue';
+import TemplateSyntax2 from './components/Essentials/Templateyntax/TemplateSyntax2.vue';
+import ReactivityFun1  from './components/Essentials/ReactivityFundamental/ReactivityFun1.vue'
+import ReactivityFun2 from './components/Essentials/ReactivityFundamental/ReactivityFun2.vue';
 
-import Computed1 from './components/learning/Computed/Computed1.vue';
-import ClassBinding from './components/learning/ClassAndStyleBinding/ClassBinding.vue';
-import StyleBinding from './components/learning/ClassAndStyleBinding/StyleBinding.vue';
+import Computed1 from './components/Essentials/Computed/Computed1.vue';
+import ClassBinding from './components/Essentials/ClassAndStyleBinding/ClassBinding.vue';
+import StyleBinding from './components/Essentials/ClassAndStyleBinding/StyleBinding.vue';
 
-import VIF from './components/learning/ConditionalRendering/VIF.vue';
-import ListRendering from './components/learning/ListRendering/ListRendering.vue';
-import VelseIf from './components/learning/ConditionalRendering/VelseIf.vue';
+import VIF from './components/Essentials/ConditionalRendering/VIF.vue';
+import ListRendering from './components/Essentials/ListRendering/ListRendering.vue';
+import VelseIf from './components/Essentials/ConditionalRendering/VelseIf.vue';
 
-import EventHandling from './components/learning/EventHandling/EventHandling1.vue';
-import EventHandling2 from './components/learning/EventHandling/EventHandling2.vue';
-import EventHandlingWithParameter from './components/learning/EventHandling/EventHandlingWithParameter.vue';
+import EventHandling from './components/Essentials/EventHandling/EventHandling1.vue';
+import EventHandling2 from './components/Essentials/EventHandling/EventHandling2.vue';
+import EventHandlingWithParameter from './components/Essentials/EventHandling/EventHandlingWithParameter.vue';
 
-import EventObject from './components/learning/EventHandling/EventObject.vue';
+import EventObject from './components/Essentials/EventHandling/EventObject.vue';
+import MethodHandler from './components/Essentials/EventHandling/MethodHandler.vue';
+import EventModifiers from './components/Essentials/EventHandling/EventModifiers.vue';
 
-import MethodHandler from './components/learning/EventHandling/MethodHandler.vue';
+import FormInput from './components/FormInputBindings/FormInput.vue';
+
+
 </script>
 
 <template>
@@ -94,6 +98,16 @@ import MethodHandler from './components/learning/EventHandling/MethodHandler.vue
       MethodHandler
     </h2>
     <MethodHandler/>
+    
+
+    <br><hr>
+    <h2 :style="{color:'red'}">EventModifiers</h2>
+    <EventModifiers/>
+
+    <br>
+    <hr>
+    <h2 style="color: blueviolet;">FormInput</h2>
+    <FormInput/>
 
     
 
