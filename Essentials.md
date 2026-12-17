@@ -92,6 +92,13 @@ ex : const user = reactive({
 
  8. Form Input Bindings 
  => Form Input Binding គឺជាវិធីដែល Vue.js ប្រើដើម្បីភ្ជាប់ទិន្នន័យ (Data) រវាង Input របស់អ្នកប្រើប្រាស់ និង JavaScript Variable ដោយប្រើ v-model។
+ 
+<!-- របៀបវែង (មិនប្រើ v-model) -->
+<input :value="text" @input="text = ($event.target as HTMLInputElement).value" />
+
+<!-- របៀបខ្លីជាមួយ v-model -->
+<input v-model="text" />
+
  - v-model	: v-model ធ្វើ Two-Way Data Binding (ភ្ជាប់ទិន្នន័យទាំង ២ ទិស)៖
   .UI → Script: ពេល User វាយ ឬជ្រើសរើសក្នុង Form → តម្លៃ ref ផ្លាស់ប្ដូរដោយស្វ័យប្រវត្តិ។
   .Script → UI: ពេលកែតម្លៃ ref ក្នុង <script> → តម្លៃក្នុង Form ក៏ Update តាមដែរ។
@@ -102,8 +109,22 @@ ex : const user = reactive({
                   (ចេញពីប្រអប់ ឬចុច Enter) 
                   មិនមែនរាល់ពេលវាយអក្សរនីមួយៗទេ
                   
-  .number          បម្លែងតម្លៃពី string ទៅជា number    <input type="number" v-model.number="age" />
-                  ដោយស្វ័យប្រវត្តិ
+  .number         បម្លែងតម្លៃដែល វាយចូលពី string       <input type="number" v-model.number="age" />
+                  ទៅជា number ដោយស្វ័យប្រវត្តិ។   
           
   .trim            លុបដកឃ្លា (space) ខាងមុខ          <input v-model.trim="username" />
                   និងខាងក្រោយដោយស្វ័យប្រវត្តិ
+
+  + Value Binding : ធម្មតា Checkbox ឱ្យតែ true / false ប៉ុន្តែ true-value និង false-value អនុញ្ញាតឱ្យអ្នកកំណត់តម្លៃផ្ទាល់ខ្លួនតាមចិត្តជំនួស true / false
+  ex. : write without true-value and false -value
+  <input type="checkbox" v-model="toggle" true-value="yes" false-value="no" />
+<!-- ធីក = "yes" | មិនធីក = "no" -->
+
+   ex. : with true-value and false-value
+   <input type="checkbox" v-model="status" :true-value="1" :false-value="0" />
+<!-- ធីក = 1 | មិនធីក = 0 -->
+
+- value="abc" → តម្លៃជា String ថេរ "abc"
+- :value="abc" → តម្លៃយកពី JavaScript/អថេរ (អាចជា String, Number, Boolean, ឬ Object)
+----------------------------------------------------------------------------------------------
+

@@ -25,8 +25,9 @@ import EventObject from './components/Essentials/EventHandling/EventObject.vue';
 import MethodHandler from './components/Essentials/EventHandling/MethodHandler.vue';
 import EventModifiers from './components/Essentials/EventHandling/EventModifiers.vue';
 
-import FormInput from './components/FormInputBindings/FormInput.vue';
-
+import FormInput from './components/Essentials/ReactivityFundamental/FormInputBindings/FormInput.vue';
+import Watch from './components/Essentials/Watchers/Watch.vue';
+import DeepWatcher from './components/Essentials/Watchers/DeepWatcher.vue';
 
 </script>
 
@@ -108,6 +109,16 @@ import FormInput from './components/FormInputBindings/FormInput.vue';
     <hr>
     <h2 style="color: blueviolet;">FormInput</h2>
     <FormInput/>
+
+    <br>
+    <hr>
+    <h2 style="color: yellow; font-size: 30px; background-color: black;">Watcher </h2>
+    <Watch/>
+
+    <br>
+    <hr>
+    <h2 style="color: red; font-size: 30; background-color: aquamarine;">DeepWatcher</h2>
+    <DeepWatcher/>
 
     
 
