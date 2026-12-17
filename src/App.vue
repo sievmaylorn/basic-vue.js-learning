@@ -29,6 +29,8 @@ import FormInput from './components/Essentials/ReactivityFundamental/FormInputBi
 import Watch from './components/Essentials/Watchers/Watch.vue';
 import DeepWatcher from './components/Essentials/Watchers/DeepWatcher.vue';
 
+import ProductView from './views/ProductView.vue';
+
 </script>
 
 <template>
@@ -120,7 +122,19 @@ import DeepWatcher from './components/Essentials/Watchers/DeepWatcher.vue';
     <h2 style="color: red; font-size: 30; background-color: aquamarine;">DeepWatcher</h2>
     <DeepWatcher/>
 
-    
+    <br>
+    <hr>
+    <h1>Get API from Product : </h1>
+    <ProductView/>
+
+    <!-- Using route with Products -->
+     <div>
+      <nav>
+        <!-- <RouterLink to="/products">Products</RouterLink> -->
+        <RouterView/>
+      </nav>
+     </div>
+     
 
 
 </template>
