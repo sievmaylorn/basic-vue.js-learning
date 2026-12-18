@@ -7,26 +7,27 @@ import {ref, onMounted} from "vue"
 import axios from "axios"
 
 import type { Product } from "@/types/product";
+import { getProducts } from "@/services/Products/product.service";
 
 // Store products from API
 const products = ref<Product[]>([]);
 
-// Get products from backend API
-const getProduct = async () =>{
-    try{
-        const respone = await axios.get<Product[]>(
-            "https://fakestoreapi.com/products"
-        )
-        products.value = respone.data
+// // Get products from backend API
+// const getProduct = async () =>{
+//     try{
+//         const respone = await axios.get<Product[]>(
+//             "https://fakestoreapi.com/products"
+//         )
+//         products.value = respone.data
 
-    }catch(error){
-        console.log("Error Fetching data", error)
-    }
-}
+//     }catch(error){
+//         console.log("Error Fetching data", error)
+//     }
+// }
 
 // Run when pag loads
 onMounted(()=>{
-    getProduct()
+    getProducts()
 })
 </script>
 

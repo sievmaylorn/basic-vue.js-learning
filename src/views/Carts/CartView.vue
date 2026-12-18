@@ -2,19 +2,20 @@
     import {ref, onMounted} from 'vue'
     import axios from 'axios'
     import type { Cart } from '@/types/cart';
+    import { getCart } from '@/services/Carts/carts.service';
 
     const carts = ref<Cart[]>([])
 
-    const getCart = async () =>{
-        try{
-            const respone = await axios.get<Cart[]>(
-                "https://fakestoreapi.com/carts"
-            )
-            carts.value = respone.data
-        }catch(error){
-            console.log("Fetching error!", error)
-        }
-    }
+    // const getCart = async () =>{
+    //     try{
+    //         const respone = await axios.get<Cart[]>(
+    //             "https://fakestoreapi.com/carts"
+    //         )
+    //         carts.value = respone.data
+    //     }catch(error){
+    //         console.log("Fetching error!", error)
+    //     }
+    // }
 
     onMounted(()=>{
         getCart()

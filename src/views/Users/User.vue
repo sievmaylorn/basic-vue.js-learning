@@ -3,18 +3,19 @@ import {ref, onMounted} from 'vue'
 import axios from 'axios'
 
 import type { User } from '@/types/user';
+import { getUser } from '@/services/Users/users.service';
 
 const users = ref<User[]>([])
-const getUser = async () => {
-    try{
-        const respone = await axios.get<User[]>(
-            `https://fakestoreapi.com/users`
-        )
-        users.value = respone.data
-    }catch(err){
-        console.log("Fetching users error!", err)
-    }
-}
+// const getUser = async () => {
+//     try{
+//         const respone = await axios.get<User[]>(
+//             `https://fakestoreapi.com/users`
+//         )
+//         users.value = respone.data
+//     }catch(err){
+//         console.log("Fetching users error!", err)
+//     }
+// }
 onMounted( () => {
     getUser()
 })
