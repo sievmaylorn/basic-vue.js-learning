@@ -11,14 +11,31 @@ const router = createRouter({
         {
             path: "/products",
             name: "Products",
-            component: ()=> import ("../views/ProductView.vue")
+            component: ()=> import ("../views/Products/ProductView.vue")
+        },
+        {
+            path: '/products/:id',
+            name: 'getproductbyid',
+            component: ()=> import("../views/Products/GetProductByID.vue")
         }
         ,
           {
-            path: "/cart",
+            path: "/carts",
             name: "carts",
-            component: ()=> import ("../views/CartView.vue")
+            component: ()=> import ("../views/Carts/CartView.vue")
+        },
+        {
+            path: "/carts/:id",
+            name: "getcartbyid",
+            component: ()=> import ("../views/Carts/GetCartByID.vue")
+        },
+
+        {
+            path: "/users",
+            name: "users",
+            component: () => import("../views/Users/User.vue")
         }
+        
     ]
 })
 

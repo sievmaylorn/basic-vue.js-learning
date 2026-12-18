@@ -29,7 +29,7 @@ import FormInput from './components/Essentials/ReactivityFundamental/FormInputBi
 import Watch from './components/Essentials/Watchers/Watch.vue';
 import DeepWatcher from './components/Essentials/Watchers/DeepWatcher.vue';
 
-import ProductView from './views/ProductView.vue';
+import ProductView from './views/Products/ProductView.vue';
 
 </script>
 
@@ -125,15 +125,16 @@ import ProductView from './views/ProductView.vue';
     <br>
     <hr>
     <h1>Get API from Product : </h1>
-    <ProductView/>
+    <!-- <ProductView/> -->
 
     <!-- Using route with Products -->
-     <div>
+         <div>
       <nav>
-        <!-- <RouterLink to="/products">Products</RouterLink> -->
-        <RouterView/>
+        <RouterLink to="/products">Products</RouterLink> |
+        <RouterLink to="/carts">Carts</RouterLink>
       </nav>
-     </div>
+      <RouterView />
+    </div>
      
 
 
