@@ -128,3 +128,60 @@ ex : const user = reactive({
 - :value="abc" → តម្លៃយកពី JavaScript/អថេរ (អាចជា String, Number, Boolean, ឬ Object)
 ----------------------------------------------------------------------------------------------
 
+8. Watcher 
+----------------------------------------------------------------------------------------------
+
+9. Template Refs
+Template Refs គឺជាវិធីសាស្ត្រដែល Vue ផ្ដល់ឱ្យយើង ដើម្បីយក Reference ទៅកាន់ HTML Element ឬ Component នៅក្នុង Template។
+
++ ប្រើ ref(null) (Beofre Vue 3.5)
+->Vue គ្រប់គ្រង HTML ដោយខ្លួនឯង។ ប៉ុន្តែពេលខ្លះ យើងត្រូវការចូលទៅកាន់ HTML Element ដោយផ្ទាល់ ដូចជា៖
+- Focus ទៅលើ Input ដោយស្វ័យប្រវត្តិ។
+- Scroll ទៅកាន់ Element មួយ។
+- ចូលទៅកាន់ HTML Element ដើម្បីប្រើ JavaScript methods។
+- Access ទៅកាន់ Child Component។
+
+ + Template Ref vs Normal Ref
+ចំណុចនេះសំខាន់ណាស់ ព្រោះទាំងពីរប្រើ ref() ដូចគ្នា ប៉ុន្តែគោលបំណងខុសគ្នា។
+-Normal Ref	               -Template Ref
+គ្រប់គ្រង Data	              Access HTML Element
+ប្រើសម្រាប់ Reactive State   	 ប្រើសម្រាប់ DOM Reference
+ref(0)	                    ref<HTMLInputElement \| null>(null)
+count.value++	              input.value?.focus()
+
++ Syntax : 
+<input ref="usernameInput" />
+onMounted(() => {
+  usernameInput.value?.focus();
+});
+
++ប្រើ useTemplateRef() ( Vue 3.5+)
+import { useTemplateRef, onMounted } from 'vue'
+const inputEl = useTemplateRef<HTMLInputElement>('my-input')
+<input ref="my-input"/>
+----------------------------------------------------------------------------------------------
++ Function Ref : គឺជាវិធីប្រើ Function នៅក្នុង ref Attribute ដើម្បីទទួលបាន Reference ទៅកាន់ DOM Element។
+
+==> Syntax : 
+<script setup lang="ts">
+function getInput(el: unknown) {
+  console.log(el)
+}
+</script>
+
+<template>
+  <input :ref="getInput" />
+</template>
+
+----------------------------------------------------------------------------------------------
+10. Components Basics 
++ Component គឺជា ផ្នែកតូចមួយនៃ UI ដែលអាចបំបែកចេញពីគ្នា និងយកទៅប្រើប្រាស់ឡើងវិញបាន។
+អត្ថប្រយោជន៍នៃ Components៖
+1. Reusability — ប្រើ Component ដដែលបានច្រើនកន្លែង។
+2. Maintainability — ងាយស្រួលកែប្រែ និងថែទាំ។
+3. Readability — Code មានរបៀបរៀបរយ និងងាយយល់។
+4. Scalability — ងាយស្រួលពង្រីក Project ធំៗ។
+
+
+----------------------------------------------------------------------------------------------
+11. LifeScycle Hooks

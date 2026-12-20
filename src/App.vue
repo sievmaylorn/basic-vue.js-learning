@@ -30,6 +30,13 @@ import Watch from './components/Essentials/Watchers/Watch.vue';
 import DeepWatcher from './components/Essentials/Watchers/DeepWatcher.vue';
 
 import ProductView from './views/Products/ProductView.vue';
+import TemplateRefs from './components/Essentials/TemplateRefs/TemplateRefs.vue';
+import UseTemplateRef from './components/Essentials/TemplateRefs/useTemplateRef.vue';
+import FunctionRef from './components/Essentials/TemplateRefs/Function Ref/FunctionRef.vue';
+import OnMounted from './components/Essentials/LifecycleHooks/onMounted.vue';
+import LifecyclsHook from './components/Essentials/LifecycleHooks/LifecyclsHook.vue';
+import OnUnmounted from './components/Essentials/LifecycleHooks/onUnmounted .vue';
+// import GlobalRegistration from './components/Components In-Depth/ComponentRegistration/GlobalRegistration.vue';
 
 </script>
 
@@ -135,6 +142,43 @@ import ProductView from './views/Products/ProductView.vue';
       </nav>
       <RouterView />
     </div>
+
+    <br>
+    <hr>
+    <TemplateRefs/>
+
+    <br>
+    <hr>
+    <h1>userTemplateRef for Vue 3.5+</h1>
+    <UseTemplateRef/>
+
+    <br>
+    <hr>
+    <h1>Function Ref</h1>
+    <FunctionRef/>
+
+    <br>
+    <hr>
+    <h1>Lifecycls Hooks</h1>
+    <OnMounted/>
+    
+    <hr>
+    <h1>Using onMouted with onBeforeMount</h1>
+    <LifecyclsHook/>
+
+    <br>
+    <h1>Timer :</h1>
+    <OnUnmounted />
+
+    <div>
+      <hr>
+      <br>
+      <h1>ComponentRegistration</h1>
+      <GlobalRegistration/>
+      
+
+    </div>
+
      
 
 
