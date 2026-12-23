@@ -36,6 +36,12 @@ import FunctionRef from './components/Essentials/TemplateRefs/Function Ref/Funct
 import OnMounted from './components/Essentials/LifecycleHooks/onMounted.vue';
 import LifecyclsHook from './components/Essentials/LifecycleHooks/LifecyclsHook.vue';
 import OnUnmounted from './components/Essentials/LifecycleHooks/onUnmounted .vue';
+import UserProfile from './components/Components In-Depth/Props/ChildComponent/UserProfile.vue';
+import PropsTypescriptInterface from './components/Components In-Depth/Props/PropsTypescriptInterface.vue';
+import SubScreen from './components/Sub-Screen/SubScreen.vue';
+import ScreenPopup from './components/Screen Popup/ScreenPopup.vue';
+
+
 // import GlobalRegistration from './components/Components In-Depth/ComponentRegistration/GlobalRegistration.vue';
 
 </script>
@@ -178,7 +184,29 @@ import OnUnmounted from './components/Essentials/LifecycleHooks/onUnmounted .vue
       
 
     </div>
+    
+    <hr><br>
+    <div>
+      <h1>Props :</h1>
+      <UserProfile/>
+      <h1>Props with Typescript :</h1>
+      <PropsTypescriptInterface name="Jenna" :age=23 email="jenna@gmail.com"/>
+    </div>
 
+    <hr><br>
+    <div>
+      <h1>SubScreen</h1>
+      <SubScreen/>
+
+    </div>
+
+    <hr>
+    <br>
+    <div><h1>ScreenPopup</h1>
+      <ScreenPopup/>
+
+
+    </div>
      
 
 
