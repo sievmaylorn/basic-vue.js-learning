@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
 import TemplateSyntax1 from './components/Essentials/Templateyntax/TemplateSyntax1.vue';
 
 // 
@@ -40,8 +38,24 @@ import UserProfile from './components/Components In-Depth/Props/ChildComponent/U
 import PropsTypescriptInterface from './components/Components In-Depth/Props/PropsTypescriptInterface.vue';
 import SubScreen from './components/Sub-Screen/SubScreen.vue';
 import ScreenPopup from './components/Screen Popup/ScreenPopup.vue';
+import MarketplaceBanner, { type BannerSlide } from './components/MarketplaceBanner.vue';
+const handleCta = (slide: BannerSlide) => {
+  console.log('Clicked:', slide.ctaLink);
+};
 
+const scrollToTop = () => {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth',
+  });
+};
 
+const scrollToBottom = () => {
+  window.scrollTo({
+    top: document.documentElement.scrollHeight,
+    behavior: 'smooth',
+  });
+};
 // import GlobalRegistration from './components/Components In-Depth/ComponentRegistration/GlobalRegistration.vue';
 
 </script>
@@ -208,13 +222,46 @@ import ScreenPopup from './components/Screen Popup/ScreenPopup.vue';
 
     </div>
      
+    <h1>MarketplaceBanner Slide</h1>
+    <main style="padding: 1.5rem;">
+      <MarketplaceBanner :interval-ms="4500" @cta-click="handleCta" />
+    </main>
 
+    <div class="scroll-controls">
+      <button type="button" @click="scrollToTop">↑ Top</button>
+      <button type="button" @click="scrollToBottom">↓ Bottom</button>
+    </div>
 
 </template>
 
 <style scoped>
 h1{
   color: gray;
+}
+
+.scroll-controls {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  z-index: 1000;
+}
+
+.scroll-controls button {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #1e293b;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.scroll-controls button:hover {
+  background-color: #334155;
 }
 /* header {
   line-height: 1.5;
